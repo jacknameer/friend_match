@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280">
+  <!-- 树干 -->
+  <path d="M95 280 Q90 240 85 200 Q80 160 90 140 Q85 120 100 100 Q115 120 110 140 Q120 160 115 200 Q110 240 105 280 Z" fill="#8B5A2B"/>
+  
+  <!-- 树枝 -->
+  <path d="M90 140 Q60 130 40 110" stroke="#8B5A2B" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M110 140 Q140 130 160 110" stroke="#8B5A2B" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M85 180 Q50 175 30 160" stroke="#8B5A2B" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M115 180 Q150 175 170 160" stroke="#8B5A2B" stroke-width="6" fill="none" stroke-linecap="round"/>
+  
+  <!-- 树冠底层 -->
+  <ellipse cx="100" cy="80" rx="80" ry="60" fill="#4CAF50" opacity="0.8"/>
+  
+  <!-- 树冠中层 -->
+  <ellipse cx="70" cy="60" rx="50" ry="40" fill="#66BB6A" opacity="0.9"/>
+  <ellipse cx="130" cy="60" rx="50" ry="40" fill="#66BB6A" opacity="0.9"/>
+  
+  <!-- 树冠顶层 -->
+  <ellipse cx="100" cy="40" rx="60" ry="35" fill="#81C784"/>
+  
+  <!-- 树冠高光 -->
+  <ellipse cx="80" cy="30" rx="25" ry="15" fill="#A5D6A7" opacity="0.7"/>
+  <ellipse cx="120" cy="50" rx="20" ry="12" fill="#A5D6A7" opacity="0.6"/>
+  
+  <!-- 小叶子装饰 -->
+  <circle cx="40" cy="100" r="8" fill="#81C784"/>
+  <circle cx="160" cy="100" r="8" fill="#81C784"/>
+  <circle cx="30" cy="150" r="6" fill="#81C784"/>
+  <circle cx="170" cy="150" r="6" fill="#81C784"/>
+</svg>

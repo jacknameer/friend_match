@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* 修复 uni-app 组件样式 */
+:root .uni-toast,
+.uni-toast {
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.uni-toast .uni-toast__content {
+  border-radius: 8px !important;
+}
